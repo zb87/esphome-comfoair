@@ -1,0 +1,13 @@
+{
+  "projectName": "comfoair v2",
+  "projectUuid": "b68faf2bed2d46898f24d85518c4a80b",
+  "schematicUuid": "440be6858824c57a",
+  "pcbUuid": "92759765faa42123",
+  "pages": {
+    "P1_MCU_USB_UI": "fee0c967c8ad5a82",
+    "P2_Power_USB": "0d92b458767797c1",
+    "P3_OEPL_TLSR": "6b5d4badc2fa3a80",
+    "P4_RS232": "732cceeac4fa6471",
+    "P5_USB_UI": "dbb57ded8e11e398"
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "passed": false,
+  "summary": {
+    "danglingEnds": 0,
+    "acuteAngles": 0,
+    "nonOrthogonal": 9,
+    "trackOverPad": 0,
+    "clearance": 0,
+    "silkscreenFlipped": 0,
+    "overlappingVias": 0,
+    "singleLayerVias": 0,
+    "widthMismatches": 2,
+    "duplicateSegments": 0,
+    "parallelCoupling": 18,
+    "antennaKeepout": 1,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 2,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 2,
+    "silkOverPad": 0,
+    "silkOffBoard": 0,
+    "decapTooFar": 6,
+    "viaInPad": 0,
+    "copperNearEdge": 0,
+    "fiducialMissing": 1,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 0,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 0,
+    "warnings": 38,
+    "total": 41
+  },
+  "trackCount": 423,
+  "viaCount": 57,
+  "padCount": 192,
+  "findings": [
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 1,
+      "primitives": [
+        "b17a78bdd4aecb30"
+      ],
+      "angleDeg": 138.27,
+      "message": "trace runs at 138.3\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 405.55,
+        "y": 1371.05
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "9f9bcbe1d05f7010"
+      ],
+      "angleDeg": 172.98,
+      "message": "trace runs at 173.0\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 556.75,
+        "y": 1200.4
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "75da4e2cc822ed5a"
+      ],
+      "angleDeg": 3.81,
+      "message": "trace runs at 3.8\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 789.25,
+        "y": 1144.35
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 1,
+      "primitives": [
+        "1024fa3cc2708900"
+      ],
+      "angleDeg": 138.23,
+      "message": "trace runs at 138.2\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 474.25,
+        "y": 853.14
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "04ae7f1690472ac5"
+      ],
+      "angleDeg": 106.53,
+      "message": "trace runs at 106.5\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 528.95,
+        "y": 652.8
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "5d3ff0c897b31ae4"
+      ],
+      "angleDeg": 168.16,
+      "message": "trace runs at 168.2\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 589.25,
+        "y": 838.9
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 1,
+      "primitives": [
+        "d7387bc5cc9d013e"
+      ],
+      "angleDeg": 150.25,
+      "message": "trace runs at 150.2\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 1045.59,
+        "y": 652.81
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "adf40709fbbb3fdb"
+      ],
+      "angleDeg": 167.7,
+      "message": "trace runs at 167.7\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 1276.1,
+        "y": 640.85
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "377b0b8a50f4096d"
+      ],
+      "angleDeg": 12.45,
+      "message": "trace runs at 12.4\u00b0 \u2014 not on the 0/45/90\u00b0 grid (free-angle routing) [\u89c4\u8303 \u00a74.1 \u63a8\u835045\u00b0\u6298\u7ebf\u6216\u5706\u5f27 \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 1411.85,
+        "y": 640.85
+      }
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "GND",
+      "designator": "C15",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part C15: entering track widths differ (8.0 vs 12.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "USB_DM_MCU",
+      "designator": "R7",
+      "widths": [
+        10,
+        5.98
+      ],
+      "message": "2-pin part R7: entering track widths differ (10.0 vs 6.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "USB_DM",
+        "USB_DP"
+      ],
+      "layer": 1,
+      "primitives": [
+        "50705dc7a88b3a7d",
+        "6864dbb70732ab05"
+      ],
+      "message": "parallel traces 19.7 mil apart over 37 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "BUCK_BST",
+        "V_IN"
+      ],
+      "layer": 1,
+      "primitives": [
+        "cbba71d0688e9778",
+        "b4cc7066b214f2e3"
+      ],
+      "message": "parallel traces 27.9 mil apart over 37 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "BUCK_BST",
+        "V_IN"
+      ],
+      "layer": 1,
+      "primitives": [
+        "cbba71d0688e9778",
+        "edc957d9c880b14a"
+      ],
+      "message": "parallel traces 27.9 mil apart over 33 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "BUCK_BST",
+        "V_IN"
+      ],
+      "layer": 1,
+      "primitives": [
+        "cbba71d0688e9778",
+        "3322db447ba45af4"
+      ],
+      "message": "parallel traces 24.9 mil apart over 20 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LED_RGB",
+        "TLSR_SWS"
+      ],
+      "layer": 2,
+      "primitives": [
+        "9def37327cbdcf9c",
+        "92df3f4b24083bc6"
+      ],
+      "message": "parallel traces 23.3 mil apart over 145 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_N",
+        "V_NEG"
+      ],
+      "layer": 1,
+      "primitives": [
+        "0cd179a47bd80ef7",
+        "2b5094058da0d617"
+      ],
+      "message": "parallel traces 24.5 mil apart over 39 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C2_N",
+        "C2_P"
+      ],
+      "layer": 1,
+      "primitives": [
+        "4b866a963455166a",
+        "dd1e45f1fc564023"
+      ],
+      "message": "parallel traces 18.8 mil apart over 161 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_N",
+        "C2_N"
+      ],
+      "layer": 1,
+      "primitives": [
+        "e9700e9aa9fb7c71",
+        "2b5094058da0d617"
+      ],
+      "message": "parallel traces 25.5 mil apart over 46 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_N",
+        "C2_N"
+      ],
+      "layer": 1,
+      "primitives": [
+        "b29c69d2176f12a4",
+        "c10053ded16dfa06"
+      ],
+      "message": "parallel traces 14.0 mil apart over 27 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_N",
+        "C2_N"
+      ],
+      "layer": 1,
+      "primitives": [
+        "dd1e45f1fc564023",
+        "6c3b216d222d0ec8"
+      ],
+      "message": "parallel traces 14.1 mil apart over 232 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "CTRL_TX",
+        "V_POS"
+      ],
+      "layer": 1,
+      "primitives": [
+        "1947970b71a2c971",
+        "9c5799301863beb6"
+      ],
+      "message": "parallel traces 28.2 mil apart over 92 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "USB_DM_MCU",
+        "V_EXT"
+      ],
+      "layer": 2,
+      "primitives": [
+        "645c90723e3adb65",
+        "fd1031d7ba244582"
+      ],
+      "message": "parallel traces 23.2 mil apart over 126 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "COMFO_RX",
+        "USB_DM_MCU"
+      ],
+      "layer": 2,
+      "primitives": [
+        "645c90723e3adb65",
+        "2e77a8548bfc6f9b"
+      ],
+      "message": "parallel traces 29.5 mil apart over 159 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "3V3_TLSR",
+        "TLSR_PWR_OFF"
+      ],
+      "layer": 2,
+      "primitives": [
+        "ebf7230dfb3f9570",
+        "dccf43a420f79eeb"
+      ],
+      "message": "parallel traces 29.9 mil apart over 58 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "COMFO_RS_RX",
+        "V_POS"
+      ],
+      "layer": 1,
+      "primitives": [
+        "edc431643df9d61b",
+        "56826801eb6b8f05"
+      ],
+      "message": "parallel traces 25.2 mil apart over 52 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "COMFO_RX",
+        "V_POS"
+      ],
+      "layer": 1,
+      "primitives": [
+        "56826801eb6b8f05",
+        "8d5658da7f430775"
+      ],
+      "message": "parallel traces 24.8 mil apart over 30 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "COMFO_RX",
+        "V_POS"
+      ],
+      "layer": 1,
+      "primitives": [
+        "c18b20e0de2b329e",
+        "3b92a1aadf91a7af"
+      ],
+      "message": "parallel traces 26.0 mil apart over 29 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "COMFO_RS_RX",
+        "COMFO_RS_TX"
+      ],
+      "layer": 2,
+      "primitives": [
+        "fb71c1e9efd990aa",
+        "b57c1e18252064dc"
+      ],
+      "message": "parallel traces 22.2 mil apart over 445 mil (< 30.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "decap-too-far",
+      "level": "WARN",
+      "net": "3V3",
+      "designator": "C1",
+      "message": "decoupling cap C1 sits 123mil (3.1mm) from the nearest 3V3 pin U1.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 507.9,
+        "y": 1464.6
+      }
+    },
+    {
+      "type": "decap-too-far",
+      "level": "WARN",
+      "net": "3V3",
+      "designator": "C11",
+      "message": "decoupling cap C11 sits 257mil (6.5mm) from the nearest 3V3 pin U2.1 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 488.2,
+        "y": 594.5
+      }
+    },
+    {
+      "type": "decap-too-far",
+      "level": "WARN",
+      "net": "3V3",
+      "designator": "C12",
+      "message": "decoupling cap C12 sits 633mil (16.1mm) from the nearest 3V3 pin U2.1 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 66.9,
+        "y": 787.4
+      }
+    },
+    {
+      "type": "decap-too-far",
+      "level": "WARN",
+      "net": "3V3",
+      "designator": "C17",
+      "message": "decoupling cap C17 sits 487mil (12.4mm) from the nearest 3V3 pin U3.16 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 1318.9,
+        "y": 641.7
+      }
+    },
+    {
+      "type": "decap-too-far",
+      "level": "WARN",
+      "net": "3V3",
+      "designator": "C2",
+      "message": "decoupling cap C2 sits 109mil (2.8mm) from the nearest 3V3 pin U1.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 507.9,
+        "y": 1366.1
+      }
+    },
+    {
+      "type": "decap-too-far",
+      "level": "WARN",
+      "net": "3V3",
+      "designator": "C6",
+      "message": "decoupling cap C6 sits 174mil (4.4mm) from the nearest 3V3 pin U1.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 511.8,
+        "y": 1255.9
+      }
+    },
+    {
+      "type": "fiducial-missing",
+      "level": "INFO",
+      "message": "board has 160 top-layer pads (SMT-scale) but only 0 fiducial(s) (FID*/MARK*) \u2014 SMT wants \u22653 non-collinear 1mm marks (JLC panel rails add their own; local marks needed for fine-pitch) [\u89c4\u8303 \u00a79 Mark\u70b9\u8bbe\u8ba1 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "antenna-keepout",
+      "level": "WARN",
+      "designator": "U1",
+      "message": "antenna component U1 (ESP32-S3-WROOM-1-N16R8) lacks complete polygon/rule coverage on: top (L1), bottom (L2) \u2014 copper there detunes the antenna (\u6bcf\u5c42\u90fd\u8981\u7981\u94fa\u94dc) [\u89c4\u8303 \u00a75.3 \u5929\u7ebf\u4e0b\u7981\u6b62\u94fa\u94dc \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "3V3",
+      "message": "power net 3V3 (16 pads) has no copper pour/plane \u2014 power should be poured, not carried by thin tracks: `pcb pour-fit --net 3V3` (2-layer) or `pcb power-planes` (4-layer) [\u89c4\u8303 \u00a75.2 \u94fa\u94dc\u7b56\u7565 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "VBUS",
+      "message": "power net VBUS (3 pads) has no copper pour/plane \u2014 power should be poured, not carried by thin tracks: `pcb pour-fit --net VBUS` (2-layer) or `pcb power-planes` (4-layer) [\u89c4\u8303 \u00a75.2 \u94fa\u94dc\u7b56\u7565 \u2014 pcb-design-rules.md]"
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "GND",
+      "primitives": [
+        "18d93c038af9ece9"
+      ],
+      "widths": [
+        8,
+        19.69
+      ],
+      "message": "power net GND: 26 track(s) below the gnd spec width 19.7 mil (thinnest 8 mil) \u2014 widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 368,
+        "y": 1408
+      }
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "VBUS",
+      "primitives": [
+        "d0a8588734500ebe"
+      ],
+      "widths": [
+        10,
+        19.69
+      ],
+      "message": "power net VBUS: 9 track(s) below the high-current spec width 19.7 mil (thinnest 10 mil) \u2014 widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]",
+      "at": {
+        "x": 872.93,
+        "y": 605.64
+      }
+    }
+  ],
+  "incomplete": false,
+  "coverage": {
+    "complete": true,
+    "componentsInventoryKnown": true,
+    "padsInventoryKnown": true,
+    "componentCount": 44,
+    "totalPads": 192,
+    "knownGeometryPads": 192,
+    "unsupportedGeometryPads": 0,
+    "unknownGeometryPads": 0,
+    "legacyGeometryPads": 0
+  }
+}

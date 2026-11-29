@@ -1,0 +1,142 @@
+[
+  {
+    "name": "P1_MCU_USB_UI",
+    "uuid": "fee0c967c8ad5a82",
+    "sheet": {
+      "bbox": {
+        "maxX": 1170,
+        "maxY": 825,
+        "minX": 0,
+        "minY": 0
+      },
+      "innerBBox": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 1150,
+        "maxY": 805
+      }
+    },
+    "keepouts": [
+      {
+        "bbox": {
+          "minX": 700,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 160
+        }
+      }
+    ]
+  },
+  {
+    "name": "P2_Power_USB",
+    "uuid": "0d92b458767797c1",
+    "sheet": {
+      "bbox": {
+        "maxX": 1170,
+        "maxY": 825,
+        "minX": 0,
+        "minY": 0
+      },
+      "innerBBox": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 1150,
+        "maxY": 805
+      }
+    },
+    "keepouts": [
+      {
+        "bbox": {
+          "minX": 700,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 160
+        }
+      }
+    ]
+  },
+  {
+    "name": "P3_OEPL_TLSR",
+    "uuid": "6b5d4badc2fa3a80",
+    "sheet": {
+      "bbox": {
+        "maxX": 1170,
+        "maxY": 825,
+        "minX": 0,
+        "minY": 0
+      },
+      "innerBBox": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 1150,
+        "maxY": 805
+      }
+    },
+    "keepouts": [
+      {
+        "bbox": {
+          "minX": 700,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 160
+        }
+      }
+    ]
+  },
+  {
+    "name": "P4_RS232",
+    "uuid": "732cceeac4fa6471",
+    "sheet": {
+      "bbox": {
+        "maxX": 1170,
+        "maxY": 825,
+        "minX": 0,
+        "minY": 0
+      },
+      "innerBBox": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 1150,
+        "maxY": 805
+      }
+    },
+    "keepouts": [
+      {
+        "bbox": {
+          "minX": 700,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 160
+        }
+      }
+    ]
+  },
+  {
+    "name": "P5_USB_UI",
+    "uuid": "dbb57ded8e11e398",
+    "sheet": {
+      "bbox": {
+        "maxX": 1170,
+        "maxY": 825,
+        "minX": 0,
+        "minY": 0
+      },
+      "innerBBox": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 1150,
+        "maxY": 805
+      }
+    },
+    "keepouts": [
+      {
+        "bbox": {
+          "minX": 700,
+          "minY": 0,
+          "maxX": 1170,
+          "maxY": 160
+        }
+      }
+    ]
+  }
+]
