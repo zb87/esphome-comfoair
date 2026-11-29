@@ -173,6 +173,18 @@
       "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
       "uuid": "f6ddb4d1896c48fb93741cc428d25950",
       "role": "diode"
+    },
+    "PRB_SW39": {
+      "sampleKey": "SW_39X29",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "uuid": "74bd52f1120e4bee9df6a4e8c1f72428",
+      "role": "switch"
+    },
+    "PRB_H1X6": {
+      "sampleKey": "H1_1X6P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "uuid": "81e297b8cc684b8eb97c4ca17920ee7e",
+      "role": "connector"
     }
   },
   "schList": {
@@ -4319,6 +4331,270 @@
         "uniqueId": "gge53",
         "x": 200,
         "y": 200
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 210.5,
+          "maxY": 607.5,
+          "minX": 189.5,
+          "minY": 598
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-1088R-02526",
+          "uuid": "d11a8c69c935bf21"
+        },
+        "componentType": "part",
+        "designator": "PRB_SW39",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "74bd52f1120e4bee9df6a4e8c1f72428"
+        },
+        "deviceResolution": {
+          "footprintSource": {
+            "instanceUuid": "b11df5eafcc99934",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "sourceKind": "project-epro2",
+            "uuid": "9c6368306ce24298bf2ce130f6c4bcc6"
+          },
+          "lcsc": "C455281",
+          "sameFootprintUUID": true,
+          "via": "native-device-source"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-SMD_L3.9-W3.0-P4.45",
+          "uuid": "b11df5eafcc99934"
+        },
+        "manufacturer": "XUNPU(讯普)",
+        "manufacturerId": "TS-1088R-02526",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Actuator Style": "圆形按钮",
+          "Actuator/Cap Color": "黑色",
+          "Circuit": "单刀单掷",
+          "Contact Current": "50mA",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TS-1088R-02526/457636.html",
+          "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:2.6N;安装方式:立贴;开关长度:3.9mm;开关宽度:2.93mm;开关高度:2.5mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:10万次;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "3.9*2.93*2.5mm 立贴 轻触开关",
+          "Length": "3.9mm",
+          "Life": "10万次",
+          "Mounting Type": "立贴",
+          "Operating Force": "2.6N",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "SMD,4x3mm",
+          "Switch Height": "2.5mm",
+          "Termination Style": "SMD接片",
+          "Voltage Rating": "12V",
+          "Width": "2.93mm",
+          "With Lamp": "-",
+          "with Bracket": "不带支架"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "01e724e7e17c4466-e8",
+            "rotation": 180,
+            "x": 180,
+            "y": 600
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "01e724e7e17c4466-e12",
+            "rotation": 0,
+            "x": 220,
+            "y": 600
+          }
+        ],
+        "pinsAvailable": true,
+        "placedDevice": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "d11a8c69c935bf21"
+        },
+        "primitiveId": "01e724e7e17c4466",
+        "rotation": 0,
+        "subPartName": "TS-1088R-02526.1",
+        "supplier": "LCSC",
+        "supplierId": "C455281",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-1088R-02526",
+          "uuid": "962ee3728cca2004"
+        },
+        "uniqueId": "",
+        "x": 200,
+        "y": 600
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 510.5,
+          "maxY": 635.5,
+          "minX": 489.5,
+          "minY": 564.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ2.54-1x6PZZ-L11.5",
+          "uuid": "e51bda3c072c5ed4"
+        },
+        "componentType": "part",
+        "designator": "PRB_H1X6",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "81e297b8cc684b8eb97c4ca17920ee7e"
+        },
+        "deviceResolution": {
+          "footprintSource": {
+            "instanceUuid": "98e4d6aebcc0a194",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "sourceKind": "project-epro2",
+            "uuid": "b22651e629714c1697b9c4f6afaafd40"
+          },
+          "lcsc": "C54876671",
+          "sameFootprintUUID": true,
+          "via": "native-device-source"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_PZ2.54-1X6PZZ-L11.5",
+          "uuid": "98e4d6aebcc0a194"
+        },
+        "manufacturer": "SHOU HAN(首韩)",
+        "manufacturerId": "PZ2.54-1x6PZZ-L11.5",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "黑色",
+          "Contact Material": "黄铜",
+          "Contact Plating": "金",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/PZ2.54-1x6PZZ-L11.5/58389786.html",
+          "Description": "插针结构:1x6P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:6P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;",
+          "Insulation Height": "2.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x6P 间距:2.54mm 方针 直插",
+          "Length of End Connection Pin": "3mm",
+          "Length of Mating Pin": "6mm",
+          "Mounting Type": "直插",
+          "Number of Pins": "6P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-40℃~+105℃",
+          "PCB Layer": "Default",
+          "Pin Structure": "1x6P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Supplier Footprint": "插件,P=2.54mm",
+          "Voltage Rating (Max)": "250V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "42a969f5a1978560-e5",
+            "rotation": 180,
+            "x": 480,
+            "y": 625
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "42a969f5a1978560-e9",
+            "rotation": 180,
+            "x": 480,
+            "y": 615
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "42a969f5a1978560-e13",
+            "rotation": 180,
+            "x": 480,
+            "y": 605
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "4",
+            "pinNumber": "4",
+            "primitiveId": "42a969f5a1978560-e17",
+            "rotation": 180,
+            "x": 480,
+            "y": 595
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "5",
+            "pinNumber": "5",
+            "primitiveId": "42a969f5a1978560-e21",
+            "rotation": 180,
+            "x": 480,
+            "y": 585
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "6",
+            "pinNumber": "6",
+            "primitiveId": "42a969f5a1978560-e25",
+            "rotation": 180,
+            "x": 480,
+            "y": 575
+          }
+        ],
+        "pinsAvailable": true,
+        "placedDevice": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "e51bda3c072c5ed4"
+        },
+        "primitiveId": "42a969f5a1978560",
+        "rotation": 0,
+        "subPartName": "PZ2.54-1X6PZZ-L11.5.1",
+        "supplier": "LCSC",
+        "supplierId": "C54876671",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ2.54-1X6PZZ-L11.5",
+          "uuid": "40bfd137c57cf704"
+        },
+        "uniqueId": "",
+        "x": 500,
+        "y": 600
       }
     ]
   },
@@ -4713,6 +4989,34 @@
           "minY": 505,
           "maxX": 307.17919921875,
           "maxY": 513
+        },
+        "source": "eda.sch_PrimitiveAttribute.getAll(parentId)+eda.sch_Primitive.getPrimitivesBBox([attributeId])"
+      },
+      {
+        "id": "0ad67d31f37bfdd7",
+        "parentId": "01e724e7e17c4466",
+        "key": "Designator",
+        "value": "PRB_SW39",
+        "visible": true,
+        "bbox": {
+          "minX": 190,
+          "minY": 610,
+          "maxX": 227.34814453125,
+          "maxY": 618
+        },
+        "source": "eda.sch_PrimitiveAttribute.getAll(parentId)+eda.sch_Primitive.getPrimitivesBBox([attributeId])"
+      },
+      {
+        "id": "0b869c4f645adde6",
+        "parentId": "42a969f5a1978560",
+        "key": "Designator",
+        "value": "PRB_H1X6",
+        "visible": true,
+        "bbox": {
+          "minX": 490,
+          "minY": 635,
+          "maxX": 525.79638671875,
+          "maxY": 643
         },
         "source": "eda.sch_PrimitiveAttribute.getAll(parentId)+eda.sch_Primitive.getPrimitivesBBox([attributeId])"
       }
@@ -10845,6 +11149,353 @@
       "uniqueId": "prb_29",
       "x": 400,
       "y": 400
+    },
+    {
+      "addIntoBom": true,
+      "availability": {
+        "bbox": "available",
+        "pads": "available"
+      },
+      "bbox": {
+        "maxX": 3610.2325,
+        "maxY": 3563.677,
+        "minX": 3389.7675,
+        "minY": 3436.323
+      },
+      "captureErrors": {},
+      "center": {
+        "x": 3500,
+        "y": 3500
+      },
+      "designator": "FP_SW_39X29",
+      "layer": 1,
+      "locked": false,
+      "manufacturerId": "TS-1088R-02526",
+      "name": "={Manufacturer Part}",
+      "padFailures": [],
+      "pads": [
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 73.2,
+          "hole": null,
+          "layer": 1,
+          "metallization": true,
+          "net": "",
+          "padNumber": "1",
+          "padType": 0,
+          "primitiveId": "be66986e0181d70ae5",
+          "rotation": 0,
+          "shape": [
+            "RECT",
+            48.4,
+            73.2,
+            0
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 48.4,
+          "x": 3414,
+          "y": 3500
+        },
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 73.2,
+          "hole": null,
+          "layer": 1,
+          "metallization": true,
+          "net": "",
+          "padNumber": "2",
+          "padType": 0,
+          "primitiveId": "be66986e0181d70ae6",
+          "rotation": 0,
+          "shape": [
+            "RECT",
+            48.4,
+            73.2,
+            0
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 48.4,
+          "x": 3586,
+          "y": 3500
+        }
+      ],
+      "primitiveId": "be66986e0181d70a",
+      "rotation": 0,
+      "supplierId": "C455281",
+      "uniqueId": "tmp_FP_SW_39X29",
+      "x": 3500,
+      "y": 3500
+    },
+    {
+      "addIntoBom": true,
+      "availability": {
+        "bbox": "available",
+        "pads": "available"
+      },
+      "bbox": {
+        "maxX": 4804.999,
+        "maxY": 3555,
+        "minX": 4195,
+        "minY": 3445
+      },
+      "captureErrors": {},
+      "center": {
+        "x": 4499.9995,
+        "y": 3500
+      },
+      "designator": "FP_H1_1X6P",
+      "layer": 1,
+      "locked": false,
+      "manufacturerId": "PZ2.54-1x6PZZ-L11.5",
+      "name": "={Manufacturer Part}",
+      "padFailures": [],
+      "pads": [
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 63,
+          "hole": [
+            "ROUND",
+            4.0158000000000005,
+            4.0158000000000005
+          ],
+          "layer": 12,
+          "metallization": true,
+          "net": "",
+          "padNumber": "1",
+          "padType": 0,
+          "primitiveId": "41eef7aa00d5adbae13",
+          "rotation": 0,
+          "shape": [
+            "RECT",
+            63,
+            63,
+            0
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 63,
+          "x": 4250,
+          "y": 3500
+        },
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 63,
+          "hole": [
+            "ROUND",
+            4.0158000000000005,
+            4.0158000000000005
+          ],
+          "layer": 12,
+          "metallization": true,
+          "net": "",
+          "padNumber": "2",
+          "padType": 0,
+          "primitiveId": "41eef7aa00d5adbae14",
+          "rotation": 0,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 63,
+          "x": 4350,
+          "y": 3500
+        },
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 63,
+          "hole": [
+            "ROUND",
+            4.0158000000000005,
+            4.0158000000000005
+          ],
+          "layer": 12,
+          "metallization": true,
+          "net": "",
+          "padNumber": "3",
+          "padType": 0,
+          "primitiveId": "41eef7aa00d5adbae15",
+          "rotation": 0,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 63,
+          "x": 4450,
+          "y": 3500
+        },
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 63,
+          "hole": [
+            "ROUND",
+            4.0158000000000005,
+            4.0158000000000005
+          ],
+          "layer": 12,
+          "metallization": true,
+          "net": "",
+          "padNumber": "4",
+          "padType": 0,
+          "primitiveId": "41eef7aa00d5adbae16",
+          "rotation": 0,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 63,
+          "x": 4550,
+          "y": 3500
+        },
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 63,
+          "hole": [
+            "ROUND",
+            4.0158000000000005,
+            4.0158000000000005
+          ],
+          "layer": 12,
+          "metallization": true,
+          "net": "",
+          "padNumber": "5",
+          "padType": 0,
+          "primitiveId": "41eef7aa00d5adbae17",
+          "rotation": 0,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 63,
+          "x": 4650,
+          "y": 3500
+        },
+        {
+          "availability": {
+            "hole": "available",
+            "shape": "available",
+            "specialPad": "available"
+          },
+          "captureErrors": {},
+          "captureSources": {
+            "hole": "getState_Hole",
+            "shape": "getState_Pad",
+            "specialPad": "getState_SpecialPad"
+          },
+          "height": 63,
+          "hole": [
+            "ROUND",
+            4.0158000000000005,
+            4.0158000000000005
+          ],
+          "layer": 12,
+          "metallization": true,
+          "net": "",
+          "padNumber": "6",
+          "padType": 0,
+          "primitiveId": "41eef7aa00d5adbae18",
+          "rotation": 0,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": [],
+          "specialPadPresent": false,
+          "width": 63,
+          "x": 4750,
+          "y": 3500
+        }
+      ],
+      "primitiveId": "41eef7aa00d5adba",
+      "rotation": 0,
+      "supplierId": "C54876671",
+      "uniqueId": "tmp_FP_H1_1X6P",
+      "x": 4500,
+      "y": 3500
     }
   ]
 }

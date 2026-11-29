@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Stage 2: Synthesize, layout-plan, compose, apply, reload, and strict-gate
-the complete 5-page schematic for comfoair v2 (44 components):
-  - Page 1 (P1_MCU_USB_UI):  ESP32-S3 + RESET/BOOT Buttons
+the complete 5-page schematic for comfoair v2 (43 components):
+  - Page 1 (P1_MCU_USB_UI):  ESP32-S3 + EN/RESET RC + BOOT Button (C455281)
   - Page 2 (P2_Power_USB):   Dual 1N5819WS OR-ing + AP63203WU-7 Buck + MCU Decoupling
-  - Page 3 (P3_OEPL_TLSR):   EWN-8258FAT1BA + AO3401A power switch + WS2812 LED + H1 (UART0+SWS)
+  - Page 3 (P3_OEPL_TLSR):   EWN-8258FAT1BA + AO3401A power switch + WS2812 LED + H1 (UART0+SWS+EN)
   - Page 4 (P4_RS232):       SP3232EEN + CN1/CN2 (identical order)
   - Page 5 (P5_USB_UI):      Minimal USB-C + J1 (I2C)
 """
@@ -24,16 +24,15 @@ os.makedirs(IMG_DIR, exist_ok=True)
 META = json.load(open(os.path.join(DATA_DIR, "project_meta.json"), encoding="utf-8"))
 PROJECT = META["projectUuid"]
 
-# All 51 components -> (probe_sampleKey, role)
+# All 43 components -> (probe_sampleKey, role)
 PART_TYPES: dict[str, tuple[str, str]] = {
-    # Page 1: P1_MCU_USB_UI (20 parts)
+    # Page 1: P1_MCU_USB_UI
     "U1":   ("U1_ESP32S3",  "mcu"),
     "C1":   ("C_100N_06",   "capacitor"),
     "C2":   ("C_22U_06",    "capacitor"),
-    "SW1":  ("SW_42X33",    "switch"),
+    "SW1":  ("SW_39X29",    "switch"),
     "R1":   ("R_10K_06",    "resistor"),
     "C4":   ("C_1U_06",     "capacitor"),
-    "SW2":  ("SW_42X33",    "switch"),
     "R2":   ("R_10K_06",    "resistor"),
     "C5":   ("C_100N_06",   "capacitor"),
     "LED1": ("LED1_WS2812", "led"),
@@ -43,7 +42,7 @@ PART_TYPES: dict[str, tuple[str, str]] = {
     "R5":   ("R_5K1_06",    "resistor"),
     "R6":   ("R_22R_06",    "resistor"),
     "R7":   ("R_22R_06",    "resistor"),
-    "H1":   ("H1_1X5P",     "connector"),
+    "H1":   ("H1_1X6P",     "connector"),
     "J1":   ("J_I2C_1X4P",  "connector"),
 
     # Page 2: P2_Power_RS232
@@ -103,10 +102,9 @@ PIN_NETS: dict[str, dict[str, str]] = {
     },
     "C1":   {"1": "GND", "2": "3V3"},
     "C2":   {"1": "GND", "2": "3V3"},
-    "SW1":  {"1": "RESET", "2": "RESET", "3": "GND", "4": "GND"},
+    "SW1":  {"1": "BOOT", "2": "GND"},
     "R1":   {"1": "3V3", "2": "RESET"},
     "C4":   {"1": "GND", "2": "RESET"},
-    "SW2":  {"1": "BOOT", "2": "BOOT", "3": "GND", "4": "GND"},
     "R2":   {"1": "3V3", "2": "BOOT"},
     "C5":   {"1": "GND", "2": "BOOT"},
     "LED1": {"2": "GND", "3": "LED_RGB", "4": "3V3"},  # 1 (DO) -> NC
@@ -124,7 +122,7 @@ PIN_NETS: dict[str, dict[str, str]] = {
     "R5":   {"1": "GND", "2": "USB_CC2"},
     "R6":   {"1": "USB_DP", "2": "USB_DP_MCU"},
     "R7":   {"1": "USB_DM", "2": "USB_DM_MCU"},
-    "H1":   {"1": "GND", "2": "TLSR_SWS", "3": "3V3", "4": "RXD0", "5": "TXD0"},
+    "H1":   {"1": "GND", "2": "TLSR_SWS", "3": "3V3", "4": "RXD0", "5": "TXD0", "6": "RESET"},
     "J1":   {"1": "GND", "2": "3V3", "3": "I2C_SCL", "4": "I2C_SDA"},
 
     # Page 2: Power + RS232
@@ -216,7 +214,7 @@ NET_POLICIES: dict[str, str] = {
 ZONES_BY_PAGE: list[tuple[str, str, list[dict]]] = [
     (
         "P1_MCU_USB_UI",
-        "ComfoAir V2 - ESP32-S3 MCU & Reset/Boot Buttons",
+        "ComfoAir V2 - ESP32-S3 MCU, EN RC & Boot Button",
         [
             {
                 "id": "MCU_CORE",
@@ -226,15 +224,15 @@ ZONES_BY_PAGE: list[tuple[str, str, list[dict]]] = [
             },
             {
                 "id": "UI_RST",
-                "title": "RESET Button & RC",
-                "coreComponentId": "comp-SW1",
-                "componentIds": ["comp-SW1", "comp-R1", "comp-C4"],
+                "title": "EN/RESET Power-On RC",
+                "coreComponentId": "comp-R1",
+                "componentIds": ["comp-R1", "comp-C4"],
             },
             {
                 "id": "UI_BOOT",
-                "title": "BOOT / Boost Button",
-                "coreComponentId": "comp-SW2",
-                "componentIds": ["comp-SW2", "comp-R2", "comp-C5"],
+                "title": "BOOT Button (C455281)",
+                "coreComponentId": "comp-SW1",
+                "componentIds": ["comp-SW1", "comp-R2", "comp-C5"],
             },
         ],
     ),
@@ -286,7 +284,7 @@ ZONES_BY_PAGE: list[tuple[str, str, list[dict]]] = [
             },
             {
                 "id": "HDR_DBG",
-                "title": "UART0 + SWS Header H1",
+                "title": "UART0 + SWS + EN Header H1",
                 "coreComponentId": "comp-H1",
                 "componentIds": ["comp-H1"],
             },
@@ -387,10 +385,9 @@ ZONES_BY_PAGE: list[tuple[str, str, list[dict]]] = [
 ATTACHMENTS = [
     # Page 1
     {"componentId": "comp-C2",  "pinNumber": "2", "attachTo": {"componentId": "comp-C1",   "pinNumber": "2"}},
-    {"componentId": "comp-R1",  "pinNumber": "2", "attachTo": {"componentId": "comp-SW1",  "pinNumber": "2"}},
-    {"componentId": "comp-C4",  "pinNumber": "2", "attachTo": {"componentId": "comp-SW1",  "pinNumber": "1"}},
-    {"componentId": "comp-R2",  "pinNumber": "2", "attachTo": {"componentId": "comp-SW2",  "pinNumber": "2"}},
-    {"componentId": "comp-C5",  "pinNumber": "2", "attachTo": {"componentId": "comp-SW2",  "pinNumber": "1"}},
+    {"componentId": "comp-C4",  "pinNumber": "2", "attachTo": {"componentId": "comp-R1",   "pinNumber": "2"}},
+    {"componentId": "comp-R2",  "pinNumber": "2", "attachTo": {"componentId": "comp-SW1",  "pinNumber": "1"}},
+    {"componentId": "comp-C5",  "pinNumber": "2", "attachTo": {"componentId": "comp-SW1",  "pinNumber": "1"}},
     {"componentId": "comp-C6",  "pinNumber": "2", "attachTo": {"componentId": "comp-LED1", "pinNumber": "4"}},
 
     # Page 2
@@ -804,7 +801,16 @@ def main() -> None:
 
                 sv = cli(["sch", "save", "--project", PROJECT, "--doc", puuid], parse_json=True)
                 assert sv.get("result", {}).get("saved") is True, f"Save failed on {pname}: {sv}"
-                cli(["doc", "reload", "--project", PROJECT, "--doc", puuid])
+                time.sleep(3.0)
+                try:
+                    cli(["doc", "reload", "--project", PROJECT, "--doc", puuid])
+                except RuntimeError as rel_err:
+                    if "context deadline exceeded" not in str(rel_err) and "DEGRADED" not in str(rel_err):
+                        raise
+                    print(f"  [reload {pname}] slow connector readiness; pausing 5s and verifying via doc open...", flush=True)
+                    time.sleep(5.0)
+                    cli(["doc", "open", puuid, "--project", PROJECT])
+                    cli(["sch", "list", "--project", PROJECT, "--doc", puuid], parse_json=True)
                 done_pages.add(pname)
                 with open(ckpt_path, "w", encoding="utf-8") as f:
                     json.dump(sorted(done_pages), f, indent=2)

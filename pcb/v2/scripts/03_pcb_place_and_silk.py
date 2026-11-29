@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Stage 3: Place 44-component minimal-USB rebalanced layout (47.8x44.8mm, R=2.0mm,
-zero mounting holes, U1 shifted East, H1 on Bottom under CN1 overhang), add L1/L2 RF
+"""Stage 3: Place 43-component minimal-USB + single-BOOT-button layout (47.8x44.8mm, R=2.0mm,
+zero mounting holes, U1 shifted East, 6-pin H1 on Bottom under CN1 overhang with EN), add L1/L2 RF
 keepouts, style 28mil/4mil silkscreen Top-Left-first without body/pad/text overlaps, add
 Front & Back pin labels for CN1/CN2/H1/J1, and add bottom-left Front Title Block.
 """
@@ -97,7 +97,7 @@ def build_pin_label_specs(comps: dict[str, dict]) -> list[dict]:
 
     cn1_names = {"1": ("12V", "V_EXT"), "2": ("TX", "COMFO_RS_TX"), "3": ("RX", "COMFO_RS_RX"), "4": ("GND", "GND")}
     cn2_names = {"1": ("12V", "V_EXT"), "2": ("TX", "CTRL_RS_TX"), "3": ("RX", "CTRL_RS_RX"), "4": ("GND", "GND")}
-    h1_names = {"1": ("GND", "GND"), "2": ("SWS", "TLSR_SWS"), "3": ("3V3", "3V3"), "4": ("RX0", "RXD0"), "5": ("TX0", "TXD0")}
+    h1_names = {"1": ("GND", "GND"), "2": ("SWS", "TLSR_SWS"), "3": ("3V3", "3V3"), "4": ("RX0", "RXD0"), "5": ("TX0", "TXD0"), "6": ("EN", "RESET")}
     j1_names = {"1": ("GND", "GND"), "2": ("3V3", "3V3"), "3": ("SCL", "I2C_SCL"), "4": ("SDA", "I2C_SDA")}
 
     specs = []
@@ -134,7 +134,7 @@ def build_pin_label_specs(comps: dict[str, dict]) -> list[dict]:
 
 
 def main() -> None:
-    print("=== Opening PCB1 & verifying 44-component netlist ===", flush=True)
+    print("=== Opening PCB1 & verifying 43-component netlist ===", flush=True)
     cli(["doc", "open", PCB_UUID, "--project", PROJECT])
 
     silk_only = "--silk-only" in sys.argv

@@ -391,7 +391,7 @@
     },
     {
       "id": "comp-C18",
-      "uniqueId": "gge97",
+      "uniqueId": "gge126",
       "ref": "C18",
       "role": "capacitor",
       "device": {
@@ -434,7 +434,7 @@
     },
     {
       "id": "comp-C19",
-      "uniqueId": "gge92",
+      "uniqueId": "gge121",
       "ref": "C19",
       "role": "capacitor",
       "device": {
@@ -520,7 +520,7 @@
     },
     {
       "id": "comp-C4",
-      "uniqueId": "gge87",
+      "uniqueId": "gge133",
       "ref": "C4",
       "role": "capacitor",
       "device": {
@@ -539,23 +539,23 @@
           "number": "1",
           "name": "1",
           "x": 765,
-          "y": 665
+          "y": 725
         },
         {
           "number": "2",
           "name": "2",
           "x": 805,
-          "y": 665
+          "y": 725
         }
       ],
       "placement": {
         "x": 785,
-        "y": 665,
+        "y": 725,
         "bbox": {
           "minX": 774.5,
-          "minY": 656.5,
+          "minY": 716.5,
           "maxX": 795.5,
-          "maxY": 673.5
+          "maxY": 733.5
         }
       },
       "pageId": "fee0c967c8ad5a82",
@@ -563,7 +563,7 @@
     },
     {
       "id": "comp-C5",
-      "uniqueId": "gge90",
+      "uniqueId": "gge136",
       "ref": "C5",
       "role": "capacitor",
       "device": {
@@ -606,7 +606,7 @@
     },
     {
       "id": "comp-C6",
-      "uniqueId": "gge100",
+      "uniqueId": "gge129",
       "ref": "C6",
       "role": "capacitor",
       "device": {
@@ -974,19 +974,19 @@
     },
     {
       "id": "comp-H1",
-      "uniqueId": "gge101",
+      "uniqueId": "gge130",
       "ref": "H1",
       "role": "connector",
       "device": {
         "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
-        "deviceUuid": "6c523678c07b441485fb2153517a5e95",
+        "deviceUuid": "81e297b8cc684b8eb97c4ca17920ee7e",
         "name": "={Manufacturer Part}"
       },
-      "footprint": "1b91ecdca9b42512",
+      "footprint": "98e4d6aebcc0a194",
       "footprintRef": {
         "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
-        "name": "HDR-TH_PZ2.54-1X5PZZ-L11.5",
-        "uuid": "1b91ecdca9b42512"
+        "name": "HDR-TH_PZ2.54-1X6PZZ-L11.5",
+        "uuid": "98e4d6aebcc0a194"
       },
       "pins": [
         {
@@ -1018,14 +1018,20 @@
           "name": "5",
           "x": 510,
           "y": 275
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "x": 510,
+          "y": 265
         }
       ],
       "placement": {
         "x": 530,
-        "y": 295,
+        "y": 290,
         "bbox": {
           "minX": 519.5,
-          "minY": 264.5,
+          "minY": 254.5,
           "maxX": 540.5,
           "maxY": 325.5
         }
@@ -1133,7 +1139,7 @@
     },
     {
       "id": "comp-LED1",
-      "uniqueId": "gge99",
+      "uniqueId": "gge128",
       "ref": "LED1",
       "role": "led",
       "device": {
@@ -1189,7 +1195,7 @@
     },
     {
       "id": "comp-Q1",
-      "uniqueId": "gge95",
+      "uniqueId": "gge124",
       "ref": "Q1",
       "role": "mosfet",
       "device": {
@@ -1238,7 +1244,7 @@
     },
     {
       "id": "comp-R1",
-      "uniqueId": "gge86",
+      "uniqueId": "gge132",
       "ref": "R1",
       "role": "resistor",
       "device": {
@@ -1256,24 +1262,24 @@
         {
           "number": "1",
           "name": "1",
-          "x": 930,
-          "y": 725
+          "x": 760,
+          "y": 695
         },
         {
           "number": "2",
           "name": "2",
-          "x": 970,
-          "y": 725
+          "x": 800,
+          "y": 695
         }
       ],
       "placement": {
-        "x": 950,
-        "y": 725,
+        "x": 780,
+        "y": 695,
         "bbox": {
-          "minX": 939.5,
-          "minY": 719.5,
-          "maxX": 960.5,
-          "maxY": 730.5
+          "minX": 769.5,
+          "minY": 689.5,
+          "maxX": 790.5,
+          "maxY": 700.5
         }
       },
       "pageId": "fee0c967c8ad5a82",
@@ -1281,7 +1287,7 @@
     },
     {
       "id": "comp-R10",
-      "uniqueId": "gge93",
+      "uniqueId": "gge122",
       "ref": "R10",
       "role": "resistor",
       "device": {
@@ -1324,7 +1330,7 @@
     },
     {
       "id": "comp-R11",
-      "uniqueId": "gge94",
+      "uniqueId": "gge123",
       "ref": "R11",
       "role": "resistor",
       "device": {
@@ -1367,7 +1373,7 @@
     },
     {
       "id": "comp-R2",
-      "uniqueId": "gge89",
+      "uniqueId": "gge135",
       "ref": "R2",
       "role": "resistor",
       "device": {
@@ -1385,24 +1391,24 @@
         {
           "number": "1",
           "name": "1",
-          "x": 255,
-          "y": 180
+          "x": 85,
+          "y": 90
         },
         {
           "number": "2",
           "name": "2",
-          "x": 295,
-          "y": 180
+          "x": 125,
+          "y": 90
         }
       ],
       "placement": {
-        "x": 275,
-        "y": 180,
+        "x": 105,
+        "y": 90,
         "bbox": {
-          "minX": 264.5,
-          "minY": 174.5,
-          "maxX": 285.5,
-          "maxY": 185.5
+          "minX": 94.5,
+          "minY": 84.5,
+          "maxX": 115.5,
+          "maxY": 95.5
         }
       },
       "pageId": "fee0c967c8ad5a82",
@@ -1582,7 +1588,7 @@
     },
     {
       "id": "comp-R8",
-      "uniqueId": "gge98",
+      "uniqueId": "gge127",
       "ref": "R8",
       "role": "resistor",
       "device": {
@@ -1625,7 +1631,7 @@
     },
     {
       "id": "comp-R9",
-      "uniqueId": "gge96",
+      "uniqueId": "gge125",
       "ref": "R9",
       "role": "resistor",
       "device": {
@@ -1668,109 +1674,42 @@
     },
     {
       "id": "comp-SW1",
-      "uniqueId": "gge85",
+      "uniqueId": "gge134",
       "ref": "SW1",
       "role": "switch",
       "device": {
         "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
-        "deviceUuid": "887be68771214f3fb5e7fe8e86179463",
+        "deviceUuid": "74bd52f1120e4bee9df6a4e8c1f72428",
         "name": "={Manufacturer Part}"
       },
-      "footprint": "1d6346e528d80a31",
+      "footprint": "b11df5eafcc99934",
       "footprintRef": {
         "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
-        "name": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
-        "uuid": "1d6346e528d80a31"
+        "name": "SW-SMD_L3.9-W3.0-P4.45",
+        "uuid": "b11df5eafcc99934"
       },
       "pins": [
         {
           "number": "1",
           "name": "1",
-          "x": 915,
-          "y": 645
+          "x": 135,
+          "y": 90
         },
         {
           "number": "2",
           "name": "2",
-          "x": 955,
-          "y": 645
-        },
-        {
-          "number": "3",
-          "name": "3",
-          "x": 915,
-          "y": 615
-        },
-        {
-          "number": "4",
-          "name": "4",
-          "x": 955,
-          "y": 615
+          "x": 175,
+          "y": 90
         }
       ],
       "placement": {
-        "x": 935,
-        "y": 635,
-        "bbox": {
-          "minX": 924.5,
-          "minY": 614.5,
-          "maxX": 945.5,
-          "maxY": 645.5
-        }
-      },
-      "pageId": "fee0c967c8ad5a82",
-      "pageName": "P1_MCU_USB_UI"
-    },
-    {
-      "id": "comp-SW2",
-      "uniqueId": "gge88",
-      "ref": "SW2",
-      "role": "switch",
-      "device": {
-        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
-        "deviceUuid": "887be68771214f3fb5e7fe8e86179463",
-        "name": "={Manufacturer Part}"
-      },
-      "footprint": "1d6346e528d80a31",
-      "footprintRef": {
-        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
-        "name": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
-        "uuid": "1d6346e528d80a31"
-      },
-      "pins": [
-        {
-          "number": "1",
-          "name": "1",
-          "x": 240,
-          "y": 100
-        },
-        {
-          "number": "2",
-          "name": "2",
-          "x": 280,
-          "y": 100
-        },
-        {
-          "number": "3",
-          "name": "3",
-          "x": 240,
-          "y": 70
-        },
-        {
-          "number": "4",
-          "name": "4",
-          "x": 280,
-          "y": 70
-        }
-      ],
-      "placement": {
-        "x": 260,
+        "x": 155,
         "y": 90,
         "bbox": {
-          "minX": 249.5,
-          "minY": 69.5,
-          "maxX": 270.5,
-          "maxY": 100.5
+          "minX": 144.5,
+          "minY": 88,
+          "maxX": 165.5,
+          "maxY": 97.5
         }
       },
       "pageId": "fee0c967c8ad5a82",
@@ -1778,7 +1717,7 @@
     },
     {
       "id": "comp-U1",
-      "uniqueId": "gge84",
+      "uniqueId": "gge131",
       "ref": "U1",
       "role": "mcu",
       "device": {
@@ -2270,7 +2209,7 @@
     },
     {
       "id": "comp-U5",
-      "uniqueId": "gge91",
+      "uniqueId": "gge120",
       "ref": "U5",
       "role": "mcu",
       "device": {
@@ -3068,6 +3007,12 @@
       "kind": "netlist"
     },
     {
+      "componentId": "comp-H1",
+      "pinNumber": "6",
+      "netId": "net-7ef2fad58d1f2f12f5d78bdf7fc7ba3ad9529010ebd071c14d69394153f6106b",
+      "kind": "netlist"
+    },
+    {
       "componentId": "comp-J1",
       "pinNumber": "1",
       "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
@@ -3262,48 +3207,12 @@
     {
       "componentId": "comp-SW1",
       "pinNumber": "1",
-      "netId": "net-7ef2fad58d1f2f12f5d78bdf7fc7ba3ad9529010ebd071c14d69394153f6106b",
+      "netId": "net-9b1b03b57528e8923f73b8e644e99f1b417446bb30da55761308b0ed06407fda",
       "kind": "netlist"
     },
     {
       "componentId": "comp-SW1",
       "pinNumber": "2",
-      "netId": "net-7ef2fad58d1f2f12f5d78bdf7fc7ba3ad9529010ebd071c14d69394153f6106b",
-      "kind": "netlist"
-    },
-    {
-      "componentId": "comp-SW1",
-      "pinNumber": "3",
-      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
-      "kind": "netlist"
-    },
-    {
-      "componentId": "comp-SW1",
-      "pinNumber": "4",
-      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
-      "kind": "netlist"
-    },
-    {
-      "componentId": "comp-SW2",
-      "pinNumber": "1",
-      "netId": "net-9b1b03b57528e8923f73b8e644e99f1b417446bb30da55761308b0ed06407fda",
-      "kind": "netlist"
-    },
-    {
-      "componentId": "comp-SW2",
-      "pinNumber": "2",
-      "netId": "net-9b1b03b57528e8923f73b8e644e99f1b417446bb30da55761308b0ed06407fda",
-      "kind": "netlist"
-    },
-    {
-      "componentId": "comp-SW2",
-      "pinNumber": "3",
-      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
-      "kind": "netlist"
-    },
-    {
-      "componentId": "comp-SW2",
-      "pinNumber": "4",
       "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
       "kind": "netlist"
     },
