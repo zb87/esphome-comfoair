@@ -1,0 +1,10 @@
+# Passive Bluetooth Proxy (25% scan duty cycle for 2.4 GHz coexistence with Wi-Fi)
+esp32_ble_tracker:
+  scan_parameters:
+    interval: 320ms
+    window: 80ms
+    active: false
+    continuous: true
+
+bluetooth_proxy:
+  active: false

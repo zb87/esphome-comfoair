@@ -1,0 +1,25 @@
+# Optional SCD41 CO2/Temperature/Humidity sensor on PCB v2 J1 header
+# J1 pinout: 1=GND, 2=3V3, 3=SCL (GPIO5), 4=SDA (GPIO4)
+i2c:
+  id: i2c_co2
+  sda: GPIO4
+  scl: GPIO5
+  scan: true
+  frequency: 100kHz
+
+sensor:
+  - platform: scd4x
+    i2c_id: i2c_co2
+    id: scd41_sensor
+    automatic_self_calibration: true
+    measurement_mode: periodic
+    update_interval: 30s
+    co2:
+      name: "SCD41 CO2"
+      id: scd41_co2
+    temperature:
+      name: "SCD41 Temperature"
+      id: scd41_temperature
+    humidity:
+      name: "SCD41 Humidity"
+      id: scd41_humidity

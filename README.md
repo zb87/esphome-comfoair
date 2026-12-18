@@ -17,23 +17,20 @@ ESPHome configuration for Zehnder ComfoAir 180 / 200 series ventilation units po
 ## 1. How to Compile and Flash
 
 ### Prerequisites
-- Docker installed (recommended), or ESPHome installed locally.
+- ESPHome installed locally (or run via Docker: `docker run --rm --net=host -v "${PWD}":/config ghcr.io/esphome/esphome <command>`).
 - An ESP32-S3 board (default target: `esp32-s3-n16r8`).
-
-### Helper Script
-The repository includes a helper script `esphome_docker.sh` that runs ESPHome inside Docker without requiring a local Python/ESPHome installation.
 
 ### Commands
 
 1. **Validate Configuration**:
    ```bash
-   ./esphome_docker.sh config comfoair.yaml
+   esphome config comfoair.yaml
    ```
 
 2. **First-Time Compile & Install (Web Flashing)**:
    - Compile the firmware binary:
      ```bash
-     ./esphome_docker.sh compile comfoair.yaml
+     esphome compile comfoair.yaml
      ```
    - The compiled factory firmware file is located at:
      `.esphome/build/comfoair/.pioenvs/comfoair/firmware.factory.bin`
@@ -44,7 +41,7 @@ The repository includes a helper script `esphome_docker.sh` that runs ESPHome in
    - Find the IP address of the device on your local network.
    - Flash updates directly over Wi-Fi:
      ```bash
-     ./esphome_docker.sh run comfoair.yaml --device=<ip_address>
+     esphome run comfoair.yaml --device=<ip_address>
      ```
 
 ---
