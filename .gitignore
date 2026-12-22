@@ -8,4 +8,5 @@
 /.cache/
 /.vscode/
 /secrets.yaml
+/comfoair-v2-local.yaml
 __pycache__/

@@ -10,6 +10,7 @@ packages:
   comfoair: !include config/comfoair-base.yaml
   led_status: !include config/led-status.yaml
   fan_boost: !include config/fan-boost.yaml
+  boot_button: !include config/boot-button.yaml
   # Optional packages
   # with_mac_suffix: !include config/with-mac-suffix.yaml
   # disable_auto_reboot: !include config/disable-auto-reboot.yaml
@@ -21,37 +22,3 @@ packages:
   # with_preset_wifi: !include config/base-with-preset-wifi.yaml
   # debug: !include config/debug.yaml
   # debug_psram: !include config/debug-psram.yaml
-
-binary_sensor:
-  - platform: gpio
-    pin:
-      number: GPIO0
-      mode:
-        input: true
-        pullup: true
-      inverted: true
-    id: boot_button
-    name: "Boot Button"
-    internal: true
-    on_click:
-      - min_length: 50ms
-        max_length: 1500ms
-        then:
-          - logger.log:
-              level: INFO
-              format: "Boot button clicked -> Starting Fan High Boost"
-          - script.execute: start_boost
-      - min_length: 5000ms
-        max_length: 15000ms
-        then:
-          - script.stop: show_led_status
-          - script.stop: on_wifi_connect
-          - script.stop: indicate_level
-          - logger.log: "Boot Button long pressed: Show RED LED for 5s, then perform factory reset"
-          - light.turn_on:
-              id: rgb_status_led
-              red: 100%
-              green: 0%
-              blue: 0%
-          - delay: 5s
-          - button.press: factory_reset_btn

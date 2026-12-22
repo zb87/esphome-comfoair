@@ -1,0 +1,82 @@
+# Physical GPIO0 boot button handler:
+# - Short press (50ms - 1.5s): Start or extend Fan High Boost
+# - Hold 10s -> solid RED LED -> release within 2s (10s - 12s): Factory reset
+# - Releasing early (< 10s) or holding past 12s cancels and restores LED status
+
+binary_sensor:
+  - platform: gpio
+    pin:
+      number: GPIO0
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+      ignore_strapping_warning: true
+    id: boot_button
+    name: "Boot Button"
+    internal: true
+    filters:
+      - delayed_on: 20ms
+      - delayed_off: 20ms
+    on_click:
+      - min_length: 50ms
+        max_length: 1500ms
+        then:
+          - logger.log:
+              level: INFO
+              format: "Boot button clicked -> Starting Fan High Boost"
+          - script.execute: start_boost
+    on_press:
+      - script.execute: boot_button_factory_reset_hold
+    on_release:
+      - script.stop: boot_button_factory_reset_hold
+      - if:
+          condition:
+            - lambda: 'return id(boot_button_reset_armed);'
+          then:
+            - globals.set:
+                id: boot_button_reset_armed
+                value: 'false'
+            - script.stop: show_led_status
+            - script.stop: on_wifi_connect
+            - script.stop: indicate_level
+            - logger.log:
+                level: WARN
+                format: "Boot Button released during reset window: Performing factory reset"
+            - button.press: factory_reset_btn
+
+script:
+  - id: boot_button_factory_reset_hold
+    mode: restart
+    then:
+      - globals.set:
+          id: boot_button_reset_armed
+          value: 'false'
+      - delay: 10s
+      - globals.set:
+          id: boot_button_reset_armed
+          value: 'true'
+      - script.stop: show_led_status
+      - script.stop: on_wifi_connect
+      - script.stop: indicate_level
+      - logger.log:
+          level: WARN
+          format: "Boot Button held 10s: Show RED LED, release within 2s to perform factory reset"
+      - light.turn_on:
+          id: rgb_status_led
+          effect: none
+      - light.turn_on:
+          id: rgb_status_led
+          red: 100%
+          green: 0%
+          blue: 0%
+          brightness: 100%
+          transition_length: 0s
+      - delay: 2s
+      - globals.set:
+          id: boot_button_reset_armed
+          value: 'false'
+      - logger.log:
+          level: INFO
+          format: "Boot Button reset window expired (> 12s): Factory reset cancelled"
+      - script.execute: show_led_status

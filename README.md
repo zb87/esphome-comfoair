@@ -84,7 +84,7 @@ The RGB status LED provides real-time visual feedback:
 | **Off** | ⚪ None | **Normal Status** (Wi-Fi connected & filter status healthy) |
 | **Solid On** | 🟣 Purple | **Filter Replacement Required** (Filter status marked as Full) |
 | **Fast Pulse** | 🔵 Blue | **Fan Level Change / Boost** (Pulses 1x for Low, 2x for Medium, 3x for High) |
-| **Solid On** (5s) | 🔴 Red | **Factory Reset Warning** (Triggers before factory reset executes) |
+| **Solid On** (2s window) | 🔴 Red | **Factory Reset Armed** (After holding Boot button 10s; release within 2s to reset) |
 
 ---
 
@@ -96,9 +96,9 @@ The physical Boot button on GPIO0 provides manual control:
   - Starts or extends the **High-Speed Fan Boost** for the configured duration (default 30m, range 10–60m).
   - Triggers 3 **BLUE fast pulses** on the status LED.
   - Reverts to the original pre-boost fan speed automatically when the timer finishes (or immediately upon ESP32 reboot if power was lost during boost).
-- **Long Press** (5s – 15s):
+- **Hold 10s, release within 2s** (10s – 12s):
   - Initiates a **Factory Reset**.
-  - Displays a solid **RED** LED for 5 seconds as a warning before erasing stored Wi-Fi credentials and resetting device configuration.
+  - After holding for **10 seconds**, the LED turns solid **RED** to arm the reset; release within the **2-second** confirmation window to erase stored Wi-Fi credentials and reset device configuration. Releasing early (< 10s) or holding past 12s cancels and restores normal LED status.
 
 ---
 

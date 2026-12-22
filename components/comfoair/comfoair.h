@@ -1,6 +1,5 @@
 #pragma once
 
-#include <deque>
 #include <algorithm>
 #include "esphome.h"
 #include "esphome/core/component.h"
@@ -251,10 +250,22 @@ public:
     // Don't proxy until WiFi STA is connected.
     if (!wifi::global_wifi_component->is_connected()) return;
 
+    if (proxy_data_index_ > 0 && (millis() - last_proxy_rx_byte_time_ >= RX_FRAME_TIMEOUT_MS)) {
+      ESP_LOGW(TAG, "Proxy RX frame timeout after %u byte(s), resetting buffer", proxy_data_index_);
+      proxy_data_index_ = 0;
+      proxy_encountered_seven_ = false;
+    }
+
     // Proxy commands from the display.
     // Read and assemble commands, but only if we don't already have one pending.
     while(uart_proxy_ != nullptr && uart_proxy_->available() != 0 && !proxy_command_ready_) {
+      if (proxy_data_index_ >= sizeof(proxy_data_)) {
+        ESP_LOGW(TAG, "Proxy RX buffer overflow at %u byte(s), resetting buffer", proxy_data_index_);
+        proxy_data_index_ = 0;
+        proxy_encountered_seven_ = false;
+      }
       uart_proxy_->read_byte(&proxy_data_[proxy_data_index_]);
+      last_proxy_rx_byte_time_ = millis();
       auto check = check_byte_(proxy_data_, proxy_data_index_, proxy_encountered_seven_);
       if (!check.has_value()) {
         // Complete message assembled. Mark ready for sending.
@@ -296,8 +307,21 @@ public:
       }
     }
 
+    if (data_index_ > 0 && (millis() - last_rx_byte_time_ >= RX_FRAME_TIMEOUT_MS)) {
+      ESP_LOGW(TAG, "ComfoAir RX frame timeout after %u byte(s), resetting buffer", data_index_);
+      data_index_ = 0;
+      encountered_seven_ = false;
+      bus_busy_ = false;
+    }
+
     while (available() != 0) {
+      if (data_index_ >= sizeof(data_)) {
+        ESP_LOGW(TAG, "ComfoAir RX buffer overflow at %u byte(s), resetting buffer", data_index_);
+        data_index_ = 0;
+        encountered_seven_ = false;
+      }
       read_byte(&data_[data_index_]);
+      last_rx_byte_time_ = millis();
       auto check = check_byte_(data_, data_index_, encountered_seven_);
       if (!check.has_value()) {
 
@@ -422,12 +446,29 @@ protected:
     if (command_data != nullptr && cmd.length > 0) {
       memcpy(cmd.data, command_data, cmd.length);
     }
-    command_queue_.push_back(cmd);
+    if (cmd.length == 0) {
+      for (size_t i = 0; i < command_queue_count_; i++) {
+        const auto &entry = command_queue_[(command_queue_head_ + i) % COMMAND_QUEUE_CAPACITY];
+        if (entry.command == cmd.command && entry.length == 0) {
+          process_command_queue_();
+          return;
+        }
+      }
+    }
+    if (command_queue_count_ >= COMMAND_QUEUE_CAPACITY) {
+      ESP_LOGW(TAG, "Command queue full (%zu), dropping oldest command 0x%02X",
+               command_queue_count_, command_queue_[command_queue_head_].command);
+      command_queue_head_ = (command_queue_head_ + 1) % COMMAND_QUEUE_CAPACITY;
+      command_queue_count_--;
+    }
+    command_queue_[command_queue_tail_] = cmd;
+    command_queue_tail_ = (command_queue_tail_ + 1) % COMMAND_QUEUE_CAPACITY;
+    command_queue_count_++;
     process_command_queue_();
   }
 
   void process_command_queue_() {
-    if (command_queue_.empty()) {
+    if (command_queue_count_ == 0) {
       return;
     }
     if (data_index_ > 0) {
@@ -450,8 +491,9 @@ protected:
     }
     last_command_time_ = now;
 
-    ComfoAirCommand cmd = command_queue_.front();
-    command_queue_.pop_front();
+    ComfoAirCommand cmd = command_queue_[command_queue_head_];
+    command_queue_head_ = (command_queue_head_ + 1) % COMMAND_QUEUE_CAPACITY;
+    command_queue_count_--;
 
     write_byte(COMMAND_PREFIX);
     write_byte(COMMAND_HEAD);
@@ -909,6 +951,9 @@ protected:
     return (uint16_t(data_[COMMAND_LEN_HEAD + start_index + 1] | data_[COMMAND_LEN_HEAD + start_index] << 8));
   }
 
+  static constexpr size_t COMMAND_QUEUE_CAPACITY = 16;
+  static constexpr uint32_t RX_FRAME_TIMEOUT_MS = 200;
+
   uint8_t data_[64];
   uint8_t data_index_{0};
   uint8_t proxy_data_[64];
@@ -917,7 +962,12 @@ protected:
   bool proxy_encountered_seven_{false};
   bool enable_fan_auto_{false};
   int32_t update_counter_{-4};
-  std::deque<ComfoAirCommand> command_queue_;
+  ComfoAirCommand command_queue_[COMMAND_QUEUE_CAPACITY]{};
+  size_t command_queue_head_{0};
+  size_t command_queue_tail_{0};
+  size_t command_queue_count_{0};
+  uint32_t last_rx_byte_time_{0};
+  uint32_t last_proxy_rx_byte_time_{0};
   uint32_t last_command_time_{0};
   bool bus_busy_{false};
   uint32_t bus_busy_time_{0};

@@ -1,0 +1,35 @@
+{
+  "active": {
+    "bay_east_ext": 3,
+    "bot_clear": 3.2,
+    "bottom_t": 1.4,
+    "btn_gap": 0.45,
+    "btn_head_d": 4.4,
+    "cheek_inset": 1.5,
+    "cn_height": 8.3,
+    "led_hole_d": 2.2,
+    "lid_east_x": 37.5,
+    "pcb_clear": 0.25,
+    "pcb_h": 44.8,
+    "pcb_r": 2,
+    "pcb_t": 1.6,
+    "pcb_w": 47.8,
+    "print_layout": false,
+    "show_hardware": false,
+    "snap_clear": 0.15,
+    "sw_height": 2.5,
+    "top_t": 1.4,
+    "wall": 2
+  },
+  "presets": {},
+  "partDisplay": {
+    "Base": {
+      "visible": false,
+      "ghost": false
+    },
+    "Top Lid": {
+      "visible": true,
+      "ghost": false
+    }
+  }
+}

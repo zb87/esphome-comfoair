@@ -1,0 +1,21 @@
+{
+  "active": {
+    "corner_radius": 3,
+    "exclude_test_points": true,
+    "exclude_thru_holes": true,
+    "frame_shape": "rect",
+    "frame_width": 6,
+    "pad_shrink_pct": 0,
+    "pcb_thickness": 1,
+    "pocket_chamfer": 0.2,
+    "pocket_clearance": 0.2,
+    "pry_notch_scale": 1,
+    "pry_notch_side": "top",
+    "show_pcb_ghost": false,
+    "side": "top",
+    "square_complex_pads": true,
+    "stencil_thickness": 0.3
+  },
+  "presets": {},
+  "partDisplay": {}
+}
